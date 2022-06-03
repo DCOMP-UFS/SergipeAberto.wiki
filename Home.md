@@ -17,19 +17,22 @@ git remote add upstream https://github.com/DCOMP-UFS/SergipeAberto.git
 
 Alguns comandos importantes para visualização e organização:
 
-//Para visualizar os dois repositórios 
+- Para visualizar os dois repositórios 
+
 git remote -v
 
 
-//Trazer as branches da upstream
+- Trazer as branches da upstream
+
 git fetch upstream
 
-//Vincular o main local com a main upstream 
+- Vincular o main local com a main upstream 
+
 git branch -u upstream/main main
 
-//Atualizar a main local com o código da main upstream 
+- Atualizar a main local com o código da main upstream 
+
 git pull
-\end{verbatim} 
 
 Para realizar alterações/adições no projeto é recomendado seguir o fluxo do [gitFlow](https://www.atlassian.com/br/git/tutorials/comparing-workflows/gitflow-workflow), em que o código só será integrado na main ao ser finalizado e revisado. Assim é preciso criar uma branch local com o comando abaixo. 
 
